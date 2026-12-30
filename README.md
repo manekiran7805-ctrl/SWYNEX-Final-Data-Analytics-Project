@@ -116,12 +116,13 @@ The project demonstrates how data cleaning, exploratory analysis and interactive
 
 These findings show associations within the dataset and do not establish causation.
 
-## 10. Project Files
+- ## 10. Project Files
 
-- `Dataset/Titanic_Cleaned.xlsx` – Cleaned passenger dataset.
-- `Data_Analysis/Titanic_EDA_Analysis.xlsx` – Exploratory data analysis workbook.
-- `Dashboard/Titanic_Interactive_Dashboard.pbix` – Interactive Power BI dashboard.
-- `Dashboard/Dashboard_Screenshot.png` – Dashboard preview.
+- `Titanic_Cleaned.xlsx` – Cleaned passenger dataset.
+- `Titanic_EDA_Analysis.xlsx` – Exploratory data analysis workbook.
+- `Titanic_Interactive_Dashboard.pbix` – Interactive Power BI dashboard.
+- `Dashboard_Screenshot.png` – Dashboard preview.
+- `README.md` – Project documentation.
 
 ## 11. Learning Outcomes
 
